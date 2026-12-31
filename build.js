@@ -527,6 +527,14 @@ function build() {
     fs.cpSync(ASSETS_DIR, path.join(SITE_DIR, 'assets'), { recursive: true });
   }
 
+ // Copy standalone pages (root-level .html files other than generated ones)  
+   const standalone = fs.readdirSync('.').filter(f =>
+        f.endsWith('.html') && !['index.html'].includes(f)
+      );
+   standalone.forEach(f => {
+        fs.copyFileSync(f, path.join(SITE_DIR,f));
+        console.log(`Copied standalone page: ${f}`);
+   });
   const projects = loadProjects();
   const home = loadHome();
   console.log(`Found ${projects.length} projects`);
