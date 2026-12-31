@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Systems Engineering and Validation · Senseways LLC</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --ink: #141414;
+        --secondary: #5c5c5c;
+        --faint: #8a8a8a;
+        --hairline: #dedede;
+        --button-bg: #141414;
+        --button-ink: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121212;
+          --ink: #f0f0f0;
+          --secondary: #a8a8a8;
+          --faint: #7d7d7d;
+          --hairline: #2e2e2e;
+          --button-bg: #f0f0f0;
+          --button-ink: #121212;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+      }
+      .page {
+        max-width: 680px;
+        margin: 0 auto;
+        padding: 64px 24px 80px;
+      }
+      h1, h2, h3 {
+        font-family: Georgia, "Times New Roman", Times, serif;
+        font-weight: 400;
+        line-height: 1.25;
+        margin: 0;
+      }
+      p { margin: 0; }
+      a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+      .intro h1 { font-size: 40px; letter-spacing: -0.01em; }
+      .byline {
+        margin-top: 10px;
+        color: var(--secondary);
+        font-size: 15px;
+      }
+      .pitch {
+        margin-top: 28px;
+        font-size: 19px;
+        line-height: 1.6;
+      }
+      .pitch + .pitch { margin-top: 14px; font-size: 17px; color: var(--secondary); }
+      .section-label {
+        margin: 0 0 18px;
+        font-size: 13px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--faint);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      .rates {
+        margin-top: 56px;
+        border-top: 1px solid var(--ink);
+        border-bottom: 1px solid var(--ink);
+        padding: 26px 0 8px;
+      }
+      .rate-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 24px;
+        padding-bottom: 18px;
+      }
+      .rate-row .what { color: var(--secondary); }
+      .rate-row .price {
+        font-family: Georgia, "Times New Roman", Times, serif;
+        font-size: 22px;
+        white-space: nowrap;
+      }
+      .rate-row .price small {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        color: var(--secondary);
+      }
+      .work { margin-top: 64px; }
+      .work-item {
+        padding: 32px 0 36px;
+        border-top: 1px solid var(--hairline);
+      }
+      .work-item:first-of-type { border-top: none; padding-top: 8px; }
+      .work-item h3 { font-size: 24px; }
+      .work-item p {
+        margin-top: 12px;
+        color: var(--secondary);
+      }
+      .background {
+        margin-top: 8px;
+        border-top: 1px solid var(--hairline);
+        padding-top: 40px;
+      }
+      .background ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .background li {
+        position: relative;
+        padding-left: 20px;
+        margin-top: 10px;
+        color: var(--secondary);
+      }
+      .background li::before {
+        content: "•";
+        position: absolute;
+        left: 2px;
+        color: var(--faint);
+      }
+      .background li strong { color: var(--ink); font-weight: 600; }
+      .terms {
+        margin-top: 56px;
+        border-top: 1px solid var(--hairline);
+        padding-top: 40px;
+      }
+      .terms p { color: var(--secondary); margin-top: 10px; }
+      .terms p:first-of-type { margin-top: 0; }
+      .contact {
+        margin-top: 56px;
+        border-top: 1px solid var(--ink);
+        padding-top: 40px;
+      }
+      .contact p { color: var(--secondary); }
+      .email-button {
+        display: inline-block;
+        margin-top: 22px;
+        background: var(--button-bg);
+        color: var(--button-ink);
+        text-decoration: none;
+        font-size: 16px;
+        padding: 13px 26px;
+        border-radius: 4px;
+      }
+      .email-button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+      .elsewhere {
+        margin-top: 30px;
+        font-size: 15px;
+        color: var(--secondary);
+      }
+      .elsewhere a { color: var(--secondary); }
+      .elsewhere span { margin: 0 6px; color: var(--faint); }
+      footer {
+        margin-top: 64px;
+        color: var(--faint);
+        font-size: 14px;
+      }
+      @media (max-width: 520px) {
+        .page { padding: 44px 20px 64px; }
+        .intro h1 { font-size: 32px; }
+        .pitch { font-size: 17.5px; }
+        .work-item h3 { font-size: 22px; }
+        .rate-row { flex-direction: column; gap: 2px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+
+      <section class="intro">
+        <h1>Systems Engineering and Validation</h1>
+        <p class="byline">Venu Sri Sabbavarapu, Senseways LLC · Princeton, New Jersey</p>
+        <p class="pitch">I am a product manager and systems engineer. My work sits where requirements, hardware, and the operator interface meet: writing requirements, setting up hardware on the bench, and validating that the product does what the requirements say.</p>
+        <p class="pitch">From 2022 to 2024 I worked as a UX HMI Systems Engineer on generator control interfaces at Caterpillar, on contract through IT Minds LLC. I now operate laboratory robotics at Labcorp, and I run Senseways, where I have been founder and product manager since January 2025. My first degree is in computer science, and I have written code and built hardware prototypes alongside the product work.</p>
+      </section>
+
+      <section class="work" aria-label="What I do">
+        <h2 class="section-label">What I do</h2>
+
+        <article class="work-item">
+          <h3>Requirements</h3>
+          <p>At Caterpillar I wrote and reviewed requirements for generator human-machine interfaces, from operator needs down to testable system requirements, and specified how the interface should behave on the embedded hardware. I do the same work now on my own products at Senseways.</p>
+        </article>
+
+        <article class="work-item">
+          <h3>Validation</h3>
+          <p>I validated operator interfaces against their requirements at Caterpillar, checking behavior on the actual hardware and recording where the product and the requirements disagreed. At Labcorp I work with laboratory robotics in production every shift, which keeps the validation work grounded in how machines behave in daily use.</p>
+        </article>
+
+        <article class="work-item">
+          <h3>Hardware and bench setup</h3>
+          <p>I set up and wire hardware on the bench to test interfaces and controls. For my graduate field project at New Mexico Highlands University I built a working book with thermochromic ink illustrations: I tested conductive materials as heating elements, sized them with P = V²/R, controlled the current with an Arduino Uno and transistors, and bound the book by hand.</p>
+        </article>
+
+        <article class="work-item">
+          <h3>Computer science and coding</h3>
+          <p>My bachelor's degree is in computer science. I have written code for prototypes and products across my career, including Arduino-based hardware control, web products at EcoFoote and DC Public Library, and the Senseways marketplace.</p>
+        </article>
+
+        <article class="work-item">
+          <h3>Product management and UX</h3>
+          <p>I have owned the full product lifecycle for over six years: user research, requirements, design, build, and release. That includes the DC Public Library search feature in 2021 and product work at EcoFoote before that.</p>
+        </article>
+      </section>
+
+      <section class="background" aria-label="Background">
+        <h2 class="section-label">Background</h2>
+        <ul>
+          <li><strong>Caterpillar, 2022 to 2024.</strong> UX HMI Systems Engineer, on contract through IT Minds LLC. Generator human-machine interfaces: requirements, interface design, bench work, and validation.</li>
+          <li><strong>Labcorp, 2026 to present.</strong> Laboratory Robotics Operator. Daily hands-on operation of laboratory robotics in a production setting.</li>
+          <li><strong>Senseways, 2025 to present.</strong> Founder and Product Manager.</li>
+          <li><strong>DC Public Library, 2021.</strong> UX work on the library search feature.</li>
+          <li><strong>EcoFoote, 2019 to 2020.</strong> Product and UX work.</li>
+          <li><strong>Education.</strong> M.A. in Media Arts and Digital Technology, New Mexico Highlands University, 2016. Bachelor's degree in Computer Science (Game Design), Singapore Institute of Management, degree awarded by the University of Wollongong, 2011. Product Management for AI and ML, elvtr, 2024.</li>
+        </ul>
+      </section>
+
+      <section class="rates" aria-label="Rate card">
+        <h2 class="section-label">Rate card</h2>
+        <div class="rate-row">
+          <span class="what">Expert calls through GLG and Guidepoint</span>
+          <span class="price">$350 <small>per hour</small></span>
+        </div>
+        <div class="rate-row">
+          <span class="what">Direct consulting</span>
+          <span class="price">$350 <small>per hour</small></span>
+        </div>
+      </section>
+
+      <section class="terms" aria-label="Terms">
+        <h2 class="section-label">Terms</h2>
+        <p>Engagements are with Senseways LLC, scoped in writing before work starts.</p>
+        <p>Consulting covers my own experience in systems engineering, validation, product, and design. It never includes confidential information about any past employer or client, and it does not include regulated professional services such as legal, medical, or engineering certification work.</p>
+      </section>
+
+      <section class="contact" aria-label="Contact">
+        <h2 class="section-label">Contact</h2>
+        <p>Write to me with the product and the work you need done. I reply with whether it fits my experience, and a scope if it does.</p>
+        <a class="email-button" href="mailto:venusri.s@gmail.com">Email venusri.s@gmail.com</a>
+        <p class="elsewhere">
+          <a href="https://svenuss.github.io">svenuss.github.io</a>
+          <span>·</span>
+          <a href="https://linkedin.com/in/svenus">LinkedIn</a>
+        </p>
+      </section>
+
+      <footer>
+        <p>Senseways LLC · Princeton, New Jersey</p>
+      </footer>
+
+    </main>
+  </body>
+</html>
